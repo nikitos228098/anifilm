@@ -4,7 +4,7 @@
   <p><b>Аниме, фильмы и сериалы на русском — без рекламы.</b><br/>Одна библиотека для веба, Android и Windows.</p>
 
   <p>
-    <img src="https://img.shields.io/badge/version-1.2.1-7c3aed?style=for-the-badge" alt="Версия 1.2.1" />
+    <img src="https://img.shields.io/badge/version-1.3.0-7c3aed?style=for-the-badge" alt="Версия 1.3.0" />
     <img src="https://img.shields.io/badge/platform-Android%20%7C%20Windows-7c3aed?style=for-the-badge" alt="Android и Windows" />
     <img src="https://img.shields.io/badge/web-anifilm.site-7c3aed?style=for-the-badge" alt="Сайт" />
   </p>
@@ -26,6 +26,7 @@
 - ⏯ **Продолжить с места** — прогресс сохраняется автоматически
 - 🔖 **Закладки** — список «посмотрю позже» под рукой
 - 🔎 **Поиск по всему каталогу** — фильмы, сериалы и аниме вместе
+- 👤 **Аккаунт** — синхронизация закладок и истории между устройствами
 - 🌗 **Тёмная и светлая темы**
 - 📱 **PWA и приложения** — сайт, Android APK и Windows EXE
 - 🚫 **Без рекламы** — чистый плеер и интерфейс
@@ -36,9 +37,9 @@
 
 | Платформа | Файл | Версия | Размер |
 |-----------|------|--------|--------|
-| 🤖 Android 7.0+ | [AniFilm.apk](https://github.com/nikitos228098/anifilm/releases/download/anifilm/AniFilm.apk) | 1.2.1 | ~6.4 MB |
-| 🪟 Windows 10/11 | [AniFilm.exe](https://github.com/nikitos228098/anifilm/releases/download/anifilm/AniFilm.exe) | 1.2.1 | ~4.9 MB |
-| 🌐 Браузер | [anifilm.site](https://anifilm.site) | 1.2.1 | — |
+| 🤖 Android 7.0+ | [AniFilm.apk](https://github.com/nikitos228098/anifilm/releases/download/anifilm/AniFilm.apk) | 1.3.0 | ~6.4 MB |
+| 🪟 Windows 10/11 | [AniFilm.exe](https://github.com/nikitos228098/anifilm/releases/download/anifilm/AniFilm.exe) | 1.3.0 | ~5.1 MB |
+| 🌐 Браузер | [anifilm.site](https://anifilm.site) | 1.3.0 | — |
 
 > Все сборки лежат в разделе [Releases](https://github.com/nikitos228098/anifilm/releases). Ссылки на скачивание постоянные.
 
@@ -64,13 +65,13 @@
 
 ---
 
-## 🆕 Что нового в 1.2.1
+## 🆕 Что нового в 1.3.0
 
-- 🔐 Ключи внешних API убраны из приложений и перенесены на защищённый сервер
-- ⚡ Ускорен поиск и исправлены ошибки загрузки каталога
-- 🛠 Исправлены дубли фильмов, работа фильтров и переключение серверов
-- 📱 Обновлены плееры и полноэкранный режим
-- 🧹 Меньше лишних запросов и ошибок в консоли
+- 👤 Аккаунты: вход и регистрация через Supabase
+- ☁️ Закладки и продолжение просмотра синхронизируются между устройствами
+- 🔐 Надёжные сессии и подтверждение email
+- 🔐 Ключи внешних API остаются на защищённом сервере
+- ⚡ Улучшена стабильность поиска и плееров
 
 ---
 
@@ -83,6 +84,7 @@
 | Сайт и API | Cloudflare Workers, Static Assets |
 | Android | Capacitor, Java 21, Android SDK |
 | Windows | Rust, wry/tao, WebView2 |
+| Аккаунты | Supabase Auth, Postgres RLS |
 | Локальный режим | Node.js / Express |
 
 ---
@@ -92,7 +94,19 @@
 <details>
 <summary><b>Это бесплатно?</b></summary>
 <br/>
-Да. Регистрация не нужна, платных подписок нет.
+Да. Аккаунт не обязателен: можно пользоваться локально без регистрации.
+</details>
+
+<details>
+<summary><b>Зачем нужен аккаунт?</b></summary>
+<br/>
+Чтобы закладки и продолжение просмотра синхронизировались между телефоном, компьютером и веб-версией.
+</details>
+
+<details>
+<summary><b>Что синхронизируется?</b></summary>
+<br/>
+Закладки и история «Продолжить просмотр». Настройки темы и поиска остаются локальными.
 </details>
 
 <details>
@@ -124,3 +138,4 @@ APK и EXE распространяются вне Google Play и Microsoft Stor
 <div align="center">
   <sub>Проект не связан с правообладателями и не хранит видеофайлы. Контент воспроизводится из сторонних источников. Используйте сервис в соответствии с законодательством вашей страны.</sub>
 </div>
+
