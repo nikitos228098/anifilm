@@ -4,7 +4,7 @@
   <p><b>Аниме, фильмы и сериалы на русском — без рекламы.</b><br/>Одна библиотека для веба, Android и Windows.</p>
 
   <p>
-    <img src="https://img.shields.io/badge/version-1.4.2-7c3aed?style=for-the-badge" alt="Версия 1.4.2" />
+    <img src="https://img.shields.io/badge/version-1.5.0-7c3aed?style=for-the-badge" alt="Версия 1.5.0" />
     <img src="https://img.shields.io/badge/platform-Android%20%7C%20Windows-7c3aed?style=for-the-badge" alt="Android и Windows" />
     <img src="https://img.shields.io/badge/web-anifilm.site-7c3aed?style=for-the-badge" alt="Сайт" />
   </p>
@@ -34,6 +34,8 @@
 - 🎬 **Кинорум друга** — вход в комнату одним нажатием
 - 📚 **Обмен подборками** — отправьте другу свои закладки
 - 📊 **Профиль и статистика** — часы, тайтлы, серии и любимые жанры
+- 🌐 **Публичный профиль** — ссылка `/u/имя` со статистикой и бейджами
+- 🏆 **Топ месяца** — самые активные зрители по часам просмотра
 - ✨ **Подборка «Для вас»** — по закладкам и истории просмотров
 - 📺 **Android TV** — управление пультом, D-pad и ТВ-баннер
 - 🏆 **Бейджи** — 14 достижений за просмотр и коллекцию
@@ -50,9 +52,9 @@
 
 | Платформа | Файл | Версия | Размер |
 |-----------|------|--------|--------|
-| 🤖 Android 7.0+ | [AniFilm.apk](https://github.com/nikitos228098/anifilm/releases/download/anifilm/AniFilm.apk) | 1.4.2 | ~6.7 MB |
-| 🪟 Windows 10/11 | [AniFilm.exe](https://github.com/nikitos228098/anifilm/releases/download/anifilm/AniFilm.exe) | 1.4.2 | ~5.2 MB |
-| 🌐 Браузер | [anifilm.site](https://anifilm.site) | 1.4.2 | — |
+| 🤖 Android 7.0+ | [AniFilm.apk](https://github.com/nikitos228098/anifilm/releases/download/anifilm/AniFilm.apk) | 1.5.0 | ~6.7 MB |
+| 🪟 Windows 10/11 | [AniFilm.exe](https://github.com/nikitos228098/anifilm/releases/download/anifilm/AniFilm.exe) | 1.5.0 | ~5.2 MB |
+| 🌐 Браузер | [anifilm.site](https://anifilm.site) | 1.5.0 | — |
 
 > Все сборки лежат в разделе [Releases](https://github.com/nikitos228098/anifilm/releases). Ссылки на скачивание постоянные.
 
@@ -78,14 +80,17 @@
 
 ---
 
-## 🆕 Что нового в 1.4.2
+## 🆕 Что нового в 1.5.0
 
-- 🎬 **AniLibria:** починен CDN (`cache-rfn` → `cache`), плеер снова загружает поток, когда CDN доступен
-- ⏳ **Нет вечной буферизации:** если поток не пошёл за 9 секунд — понятная ошибка
-- 🔁 **Автопереход на Kodik:** при недоступности AniLibria включается альтернативная озвучка
+- 🌐 **Публичные профили:** ссылка `/u/имя` со статистикой, жанрами и бейджами
+- 🏆 **Итоги месяца:** топ активных зрителей по часам просмотра
+- 🥇 **Подиум и рейтинг:** топ-3 и список до 20 человек, переход в профиль по клику
+- 🔒 **Приватность:** профиль можно скрыть из топа и по ссылке
+- 📈 **Топ месяца на главной** с быстрым переходом к итогам
 - 👀 Активность друзей и вход в Кинорум
 - 📚 Обмен подборками закладок
 - ✏️ Смена отображаемого имени и поиск друзей
+- 🎬 AniLibria: исправлен CDN и автопереход на Kodik
 - 🎯 Правильные фильмы в плеере
 - ✅ Авто-«Просмотрено» на 98%
 - 📺 Android TV: D-pad и ТВ-баннер
