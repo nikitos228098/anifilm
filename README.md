@@ -4,7 +4,7 @@
   <p><b>Аниме, фильмы и сериалы на русском — без рекламы.</b><br/>Одна библиотека для веба, Android и Windows.</p>
 
   <p>
-    <img src="https://img.shields.io/badge/version-1.3.8-7c3aed?style=for-the-badge" alt="Версия 1.3.8" />
+    <img src="https://img.shields.io/badge/version-1.3.9-7c3aed?style=for-the-badge" alt="Версия 1.3.9" />
     <img src="https://img.shields.io/badge/platform-Android%20%7C%20Windows-7c3aed?style=for-the-badge" alt="Android и Windows" />
     <img src="https://img.shields.io/badge/web-anifilm.site-7c3aed?style=for-the-badge" alt="Сайт" />
   </p>
@@ -45,9 +45,9 @@
 
 | Платформа | Файл | Версия | Размер |
 |-----------|------|--------|--------|
-| 🤖 Android 7.0+ | [AniFilm.apk](https://github.com/nikitos228098/anifilm/releases/download/anifilm/AniFilm.apk) | 1.3.8 | ~6.7 MB |
-| 🪟 Windows 10/11 | [AniFilm.exe](https://github.com/nikitos228098/anifilm/releases/download/anifilm/AniFilm.exe) | 1.3.8 | ~5.2 MB |
-| 🌐 Браузер | [anifilm.site](https://anifilm.site) | 1.3.8 | — |
+| 🤖 Android 7.0+ | [AniFilm.apk](https://github.com/nikitos228098/anifilm/releases/download/anifilm/AniFilm.apk) | 1.3.9 | ~6.7 MB |
+| 🪟 Windows 10/11 | [AniFilm.exe](https://github.com/nikitos228098/anifilm/releases/download/anifilm/AniFilm.exe) | 1.3.9 | ~5.2 MB |
+| 🌐 Браузер | [anifilm.site](https://anifilm.site) | 1.3.9 | — |
 
 > Все сборки лежат в разделе [Releases](https://github.com/nikitos228098/anifilm/releases). Ссылки на скачивание постоянные.
 
@@ -73,13 +73,13 @@
 
 ---
 
-## 🆕 Что нового в 1.3.8
+## 🆕 Что нового в 1.3.9
 
-- ✅ Тайтлы, просмотренные на 98% или до конца, автоматически помечаются «просмотрено»
-- 📚 Досмотренное само добавляется в закладки — даже если вы не сохраняли его вручную
-- 🗂 Вкладка «Просмотрено» со счётчиком в закладках
-- 🔔 Уведомление «просмотрено · добавлено в закладки»
-- 🎬 Для сериалов и аниме — завершение по последней серии
+- 🎯 Исправлены фильмы, у которых плеер открывал чужой тайтл
+- 🔎 ID теперь подтверждается по точному названию и году, без «первого результата»
+- 🧹 Поиск скрывает нерелевантные результаты чужого поиска
+- ✅ Авто-«Просмотрено» на 98% и добавление в закладки
+- 🗂 Вкладка «Просмотрено» со счётчиком
 - 📺 Android TV: D-pad, пульт и ТВ-баннер
 - ✨ Подборка «Для вас» по закладкам и истории
 - ⏯ Синхронизация Кинорума
