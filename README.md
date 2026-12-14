@@ -4,7 +4,7 @@
   <p><b>Аниме, фильмы и сериалы на русском — без рекламы.</b><br/>Одна библиотека для веба, Android и Windows.</p>
 
   <p>
-    <img src="https://img.shields.io/badge/version-1.3.1-7c3aed?style=for-the-badge" alt="Версия 1.3.1" />
+    <img src="https://img.shields.io/badge/version-1.3.2-7c3aed?style=for-the-badge" alt="Версия 1.3.2" />
     <img src="https://img.shields.io/badge/platform-Android%20%7C%20Windows-7c3aed?style=for-the-badge" alt="Android и Windows" />
     <img src="https://img.shields.io/badge/web-anifilm.site-7c3aed?style=for-the-badge" alt="Сайт" />
   </p>
@@ -27,6 +27,7 @@
 - 🔖 **Закладки** — список «посмотрю позже» под рукой
 - 🔎 **Поиск по всему каталогу** — фильмы, сериалы и аниме вместе
 - 👤 **Аккаунт** — синхронизация закладок и истории между устройствами
+- 🔒 **Безопасные плееры** — сторонние iframe изолированы
 - 🗑 **Удаление аккаунта** — прямо в приложении, без переписки с поддержкой
 - 🌗 **Тёмная и светлая темы**
 - 📱 **PWA и приложения** — сайт, Android APK и Windows EXE
@@ -38,9 +39,9 @@
 
 | Платформа | Файл | Версия | Размер |
 |-----------|------|--------|--------|
-| 🤖 Android 7.0+ | [AniFilm.apk](https://github.com/nikitos228098/anifilm/releases/download/anifilm/AniFilm.apk) | 1.3.1 | ~6.4 MB |
-| 🪟 Windows 10/11 | [AniFilm.exe](https://github.com/nikitos228098/anifilm/releases/download/anifilm/AniFilm.exe) | 1.3.1 | ~5.1 MB |
-| 🌐 Браузер | [anifilm.site](https://anifilm.site) | 1.3.1 | — |
+| 🤖 Android 7.0+ | [AniFilm.apk](https://github.com/nikitos228098/anifilm/releases/download/anifilm/AniFilm.apk) | 1.3.2 | ~6.4 MB |
+| 🪟 Windows 10/11 | [AniFilm.exe](https://github.com/nikitos228098/anifilm/releases/download/anifilm/AniFilm.exe) | 1.3.2 | ~5.1 MB |
+| 🌐 Браузер | [anifilm.site](https://anifilm.site) | 1.3.2 | — |
 
 > Все сборки лежат в разделе [Releases](https://github.com/nikitos228098/anifilm/releases). Ссылки на скачивание постоянные.
 
@@ -66,9 +67,10 @@
 
 ---
 
-## 🆕 Что нового в 1.3.1
+## 🆕 Что нового в 1.3.2
 
 - 👤 Аккаунты: вход и регистрация через Supabase
+- 🔒 Плееры изолированы через iframe sandbox
 - 🗑 Удаление аккаунта прямо из приложения
 - ☁️ Закладки и продолжение просмотра синхронизируются между устройствами
 - 🔐 Надёжные сессии и подтверждение email
@@ -140,6 +142,7 @@ APK и EXE распространяются вне Google Play и Microsoft Stor
 <div align="center">
   <sub>Проект не связан с правообладателями и не хранит видеофайлы. Контент воспроизводится из сторонних источников. Используйте сервис в соответствии с законодательством вашей страны.</sub>
 </div>
+
 
 
 
