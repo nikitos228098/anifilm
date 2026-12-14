@@ -4,7 +4,7 @@
   <p><b>Аниме, фильмы и сериалы на русском — без рекламы.</b><br/>Одна библиотека для веба, Android и Windows.</p>
 
   <p>
-    <img src="https://img.shields.io/badge/version-1.3.2-7c3aed?style=for-the-badge" alt="Версия 1.3.2" />
+    <img src="https://img.shields.io/badge/version-1.3.3-7c3aed?style=for-the-badge" alt="Версия 1.3.3" />
     <img src="https://img.shields.io/badge/platform-Android%20%7C%20Windows-7c3aed?style=for-the-badge" alt="Android и Windows" />
     <img src="https://img.shields.io/badge/web-anifilm.site-7c3aed?style=for-the-badge" alt="Сайт" />
   </p>
@@ -27,6 +27,8 @@
 - 🔖 **Закладки** — список «посмотрю позже» под рукой
 - 🔎 **Поиск по всему каталогу** — фильмы, сериалы и аниме вместе
 - 👤 **Аккаунт** — синхронизация закладок и истории между устройствами
+- 📊 **Профиль и статистика** — часы, тайтлы, серии и любимые жанры
+- 🏆 **Бейджи** — 14 достижений за просмотр и коллекцию
 - 🔒 **Безопасные плееры** — сторонние iframe изолированы
 - 🗑 **Удаление аккаунта** — прямо в приложении, без переписки с поддержкой
 - 🌗 **Тёмная и светлая темы**
@@ -39,9 +41,9 @@
 
 | Платформа | Файл | Версия | Размер |
 |-----------|------|--------|--------|
-| 🤖 Android 7.0+ | [AniFilm.apk](https://github.com/nikitos228098/anifilm/releases/download/anifilm/AniFilm.apk) | 1.3.2 | ~6.4 MB |
-| 🪟 Windows 10/11 | [AniFilm.exe](https://github.com/nikitos228098/anifilm/releases/download/anifilm/AniFilm.exe) | 1.3.2 | ~5.1 MB |
-| 🌐 Браузер | [anifilm.site](https://anifilm.site) | 1.3.2 | — |
+| 🤖 Android 7.0+ | [AniFilm.apk](https://github.com/nikitos228098/anifilm/releases/download/anifilm/AniFilm.apk) | 1.3.3 | ~6.4 MB |
+| 🪟 Windows 10/11 | [AniFilm.exe](https://github.com/nikitos228098/anifilm/releases/download/anifilm/AniFilm.exe) | 1.3.3 | ~5.1 MB |
+| 🌐 Браузер | [anifilm.site](https://anifilm.site) | 1.3.3 | — |
 
 > Все сборки лежат в разделе [Releases](https://github.com/nikitos228098/anifilm/releases). Ссылки на скачивание постоянные.
 
@@ -67,8 +69,11 @@
 
 ---
 
-## 🆕 Что нового в 1.3.2
+## 🆕 Что нового в 1.3.3
 
+- 📊 Профиль со статистикой: часы за экраном, тайтлы, серии и дни подряд
+- 🏆 14 бейджей за просмотр, жанры, ночные сеансы и закладки
+- 🎚 Уровень профиля и любимые жанры
 - 👤 Аккаунты: вход и регистрация через Supabase
 - 🔒 Плееры изолированы через iframe sandbox
 - 🗑 Удаление аккаунта прямо из приложения
