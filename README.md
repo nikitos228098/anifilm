@@ -4,7 +4,7 @@
   <p><b>Аниме, фильмы и сериалы на русском — без рекламы.</b><br/>Одна библиотека для веба, Android и Windows.</p>
 
   <p>
-    <img src="https://img.shields.io/badge/version-1.4.1-7c3aed?style=for-the-badge" alt="Версия 1.4.1" />
+    <img src="https://img.shields.io/badge/version-1.4.2-7c3aed?style=for-the-badge" alt="Версия 1.4.2" />
     <img src="https://img.shields.io/badge/platform-Android%20%7C%20Windows-7c3aed?style=for-the-badge" alt="Android и Windows" />
     <img src="https://img.shields.io/badge/web-anifilm.site-7c3aed?style=for-the-badge" alt="Сайт" />
   </p>
@@ -50,9 +50,9 @@
 
 | Платформа | Файл | Версия | Размер |
 |-----------|------|--------|--------|
-| 🤖 Android 7.0+ | [AniFilm.apk](https://github.com/nikitos228098/anifilm/releases/download/anifilm/AniFilm.apk) | 1.4.1 | ~6.7 MB |
-| 🪟 Windows 10/11 | [AniFilm.exe](https://github.com/nikitos228098/anifilm/releases/download/anifilm/AniFilm.exe) | 1.4.1 | ~5.2 MB |
-| 🌐 Браузер | [anifilm.site](https://anifilm.site) | 1.4.1 | — |
+| 🤖 Android 7.0+ | [AniFilm.apk](https://github.com/nikitos228098/anifilm/releases/download/anifilm/AniFilm.apk) | 1.4.2 | ~6.7 MB |
+| 🪟 Windows 10/11 | [AniFilm.exe](https://github.com/nikitos228098/anifilm/releases/download/anifilm/AniFilm.exe) | 1.4.2 | ~5.2 MB |
+| 🌐 Браузер | [anifilm.site](https://anifilm.site) | 1.4.2 | — |
 
 > Все сборки лежат в разделе [Releases](https://github.com/nikitos228098/anifilm/releases). Ссылки на скачивание постоянные.
 
@@ -78,27 +78,23 @@
 
 ---
 
-## 🆕 Что нового в 1.4.1
+## 🆕 Что нового в 1.4.2
 
-- 👀 **Активность друзей:** видно, что друг смотрит прямо сейчас
-- 🎬 **Кинорум друга:** если друг в комнате — кнопка «Войти» сразу открывает её
-- 📚 **Обмен подборками:** отправьте другу свои закладки, он добавит их одним нажатием
-- ✏️ **Смена отображаемого имени** и поиск по нему
-- 👥 **Друзья:** заявки, принятие, удаление
-- 🎯 Исправлены фильмы, у которых плеер открывал чужой тайтл
-- ✅ Авто-«Просмотрено» на 98% и добавление в закладки
-- 📺 Android TV: D-pad, пульт и ТВ-баннер
-- ✨ Подборка «Для вас» по закладкам и истории
+- 🎬 **AniLibria:** починен CDN (`cache-rfn` → `cache`), плеер снова загружает поток, когда CDN доступен
+- ⏳ **Нет вечной буферизации:** если поток не пошёл за 9 секунд — понятная ошибка
+- 🔁 **Автопереход на Kodik:** при недоступности AniLibria включается альтернативная озвучка
+- 👀 Активность друзей и вход в Кинорум
+- 📚 Обмен подборками закладок
+- ✏️ Смена отображаемого имени и поиск друзей
+- 🎯 Правильные фильмы в плеере
+- ✅ Авто-«Просмотрено» на 98%
+- 📺 Android TV: D-pad и ТВ-баннер
+- ✨ Подборка «Для вас»
 - ⏯ Синхронизация Кинорума
 - 💬 Чат комнаты и список участников
 - 📊 Профиль со статистикой и бейджами
-- 👤 Аккаунты: вход и регистрация через Supabase
+- 👤 Аккаунты через Supabase
 - 🔒 Плееры изолированы через iframe sandbox
-- 🗑 Удаление аккаунта прямо из приложения
-- ☁️ Закладки и продолжение просмотра синхронизируются между устройствами
-- 🔐 Надёжные сессии и подтверждение email
-- 🔐 Ключи внешних API остаются на защищённом сервере
-- ⚡ Улучшена стабильность поиска и плееров
 
 ---
 
