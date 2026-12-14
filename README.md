@@ -4,7 +4,7 @@
   <p><b>Аниме, фильмы и сериалы на русском — без рекламы.</b><br/>Одна библиотека для веба, Android и Windows.</p>
 
   <p>
-    <img src="https://img.shields.io/badge/version-1.6.0-7c3aed?style=for-the-badge" alt="Версия 1.6.0" />
+    <img src="https://img.shields.io/badge/version-1.7.0-7c3aed?style=for-the-badge" alt="Версия 1.7.0" />
     <img src="https://img.shields.io/badge/platform-Android%20%7C%20Windows-7c3aed?style=for-the-badge" alt="Android и Windows" />
     <img src="https://img.shields.io/badge/web-anifilm.site-7c3aed?style=for-the-badge" alt="Сайт" />
   </p>
@@ -30,6 +30,8 @@
 - 👤 **Аккаунт** — синхронизация закладок и истории между устройствами
 - ✏️ **Отображаемое имя** — как вас видят друзья и участники Кинорума
 - 👥 **Друзья** — поиск по имени, заявки и список друзей
+- ⭐ **Оценки** — фильм можно оценить от 1 до 10 после просмотра
+- 🎯 **Друзья рекомендуют** — подборка на главной из оценок 8+
 - 👀 **Активность друзей** — кто что смотрит и в какой комнате
 - 🎬 **Кинорум друга** — вход в комнату одним нажатием
 - 📚 **Обмен подборками** — отправьте другу свои закладки
@@ -53,9 +55,9 @@
 
 | Платформа | Файл | Версия | Размер |
 |-----------|------|--------|--------|
-| 🤖 Android 7.0+ | [AniFilm.apk](https://github.com/nikitos228098/anifilm/releases/download/anifilm/AniFilm.apk) | 1.6.0 | ~6.7 MB |
-| 🪟 Windows 10/11 | [AniFilm.exe](https://github.com/nikitos228098/anifilm/releases/download/anifilm/AniFilm.exe) | 1.6.0 | ~5.2 MB |
-| 🌐 Браузер | [anifilm.site](https://anifilm.site) | 1.6.0 | — |
+| 🤖 Android 7.0+ | [AniFilm.apk](https://github.com/nikitos228098/anifilm/releases/download/anifilm/AniFilm.apk) | 1.7.0 | ~6.7 MB |
+| 🪟 Windows 10/11 | [AniFilm.exe](https://github.com/nikitos228098/anifilm/releases/download/anifilm/AniFilm.exe) | 1.7.0 | ~5.2 MB |
+| 🌐 Браузер | [anifilm.site](https://anifilm.site) | 1.7.0 | — |
 
 > Все сборки лежат в разделе [Releases](https://github.com/nikitos228098/anifilm/releases). Ссылки на скачивание постоянные.
 
@@ -81,7 +83,15 @@
 
 ---
 
-## 🆕 Что нового в 1.6.0
+## 🆕 Что нового в 1.7.0
+
+- ⭐ **Оценка после просмотра** — плеер предлагает поставить 1–10, когда фильм почти досмотрен
+- 👥 **«Друзья рекомендуют»** — подборка на главной из оценок 8 и выше
+- 🎯 **Кнопка «Оценить»** прямо в плеере, свою оценку можно изменить
+- 🛠 **Надёжная загрузка** — повторная попытка для ленивых чанков после деплоя
+- 🎨 **Настройки:** 6 тем, акценты, углы, размер, анимации и блоки главной
+
+### Из 1.6.0
 
 - 🎨 **Отдельная вкладка «Настройки»** — вся кастомизация в одном месте, иконка-шестерёнка в шапке
 - 🌗 **6 тем:** Night, Lavender, AMOLED, Sepia, Ocean, Contrast
