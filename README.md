@@ -4,7 +4,7 @@
   <p><b>Аниме, фильмы и сериалы на русском — без рекламы.</b><br/>Одна библиотека для веба, Android и Windows.</p>
 
   <p>
-    <img src="https://img.shields.io/badge/version-1.3.5-7c3aed?style=for-the-badge" alt="Версия 1.3.5" />
+    <img src="https://img.shields.io/badge/version-1.3.6-7c3aed?style=for-the-badge" alt="Версия 1.3.6" />
     <img src="https://img.shields.io/badge/platform-Android%20%7C%20Windows-7c3aed?style=for-the-badge" alt="Android и Windows" />
     <img src="https://img.shields.io/badge/web-anifilm.site-7c3aed?style=for-the-badge" alt="Сайт" />
   </p>
@@ -42,9 +42,9 @@
 
 | Платформа | Файл | Версия | Размер |
 |-----------|------|--------|--------|
-| 🤖 Android 7.0+ | [AniFilm.apk](https://github.com/nikitos228098/anifilm/releases/download/anifilm/AniFilm.apk) | 1.3.5 | ~6.4 MB |
-| 🪟 Windows 10/11 | [AniFilm.exe](https://github.com/nikitos228098/anifilm/releases/download/anifilm/AniFilm.exe) | 1.3.5 | ~5.1 MB |
-| 🌐 Браузер | [anifilm.site](https://anifilm.site) | 1.3.5 | — |
+| 🤖 Android 7.0+ | [AniFilm.apk](https://github.com/nikitos228098/anifilm/releases/download/anifilm/AniFilm.apk) | 1.3.6 | ~6.4 MB |
+| 🪟 Windows 10/11 | [AniFilm.exe](https://github.com/nikitos228098/anifilm/releases/download/anifilm/AniFilm.exe) | 1.3.6 | ~5.1 MB |
+| 🌐 Браузер | [anifilm.site](https://anifilm.site) | 1.3.6 | — |
 
 > Все сборки лежат в разделе [Releases](https://github.com/nikitos228098/anifilm/releases). Ссылки на скачивание постоянные.
 
@@ -70,16 +70,18 @@
 
 ---
 
-## 🆕 Что нового в 1.3.5
+## 🆕 Что нового в 1.3.6
 
+- ⏯ Синхронизация просмотра: гость повторяет play, pause и перемотку хоста
+- 🔁 Компенсация задержки: позиция досчитывается на стороне гостя
+- 📊 Индикатор «синхронно» и отставание в секундах прямо в комнате
+- 🎚 Переключатель «авто» — можно смотреть в своём темпе
 - 🎬 В окне Кинорума — весь каталог фильмов и аниме
 - 🔎 Поиск тайтла прямо в комнате
 - 🎚 Фильтры: все, фильмы, сериалы, аниме
-- 🎬 Кинорум: комната по ссылке, чат и список участников
-- ⏱ Синхронизация: хост отправляет позицию, гость догоняет одним нажатием
+- 💬 Чат комнаты и список участников
 - 📊 Профиль со статистикой: часы за экраном, тайтлы, серии и дни подряд
 - 🏆 14 бейджей за просмотр, жанры, ночные сеансы и закладки
-- 🎚 Уровень профиля и любимые жанры
 - 👤 Аккаунты: вход и регистрация через Supabase
 - 🔒 Плееры изолированы через iframe sandbox
 - 🗑 Удаление аккаунта прямо из приложения
