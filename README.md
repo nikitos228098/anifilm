@@ -4,7 +4,7 @@
   <p><b>Аниме, фильмы и сериалы на русском — без рекламы.</b><br/>Одна библиотека для веба, Android и Windows.</p>
 
   <p>
-    <img src="https://img.shields.io/badge/version-1.14.0-7c3aed?style=for-the-badge" alt="Версия 1.14.0" />
+    <img src="https://img.shields.io/badge/version-1.15.0-7c3aed?style=for-the-badge" alt="Версия 1.15.0" />
     <img src="https://img.shields.io/badge/platform-Android%20%7C%20Windows-7c3aed?style=for-the-badge" alt="Android и Windows" />
     <img src="https://img.shields.io/badge/web-anifilm.site-7c3aed?style=for-the-badge" alt="Сайт" />
   </p>
@@ -41,6 +41,8 @@
 - 🤖 **Подборка от ИИ** — 8 тайтлов с настроением и объяснением, обновляется раз в 3 дня
 - 🔗 **Адреса и «Назад»** — вкладки, поиск и тайтлы живут в URL
 - 🚩 **Жалобы на плеер** — кнопка «Проблема» и статус источников в настройках
+- 🛡 **Безопасность** — CSP и защитные заголовки, release-подпись APK, блокировки и фильтр чата
+- 📊 **Админ-панель** — сводка по логам, жалобам и пользователям в настройках
 - 📥 **Импорт закладок** — XML из Shikimori / MyAnimeList и JSON AniFilm
 - 🔗 **Ссылки на тайтлы** — `/film/…` и `/anime/…` сразу открывают плеер
 - 👀 **Активность друзей** — кто что смотрит и в какой комнате
@@ -66,9 +68,9 @@
 
 | Платформа | Файл | Версия | Размер |
 |-----------|------|--------|--------|
-| 🤖 Android 7.0+ | [AniFilm.apk](https://github.com/nikitos228098/anifilm/releases/download/anifilm/AniFilm.apk) | 1.14.0 | ~6.7 MB |
-| 🪟 Windows 10/11 | [AniFilm.exe](https://github.com/nikitos228098/anifilm/releases/download/anifilm/AniFilm.exe) | 1.14.0 | ~5.4 MB |
-| 🌐 Браузер | [anifilm.site](https://anifilm.site) | 1.14.0 | — |
+| 🤖 Android 7.0+ | [AniFilm.apk](https://github.com/nikitos228098/anifilm/releases/download/anifilm/AniFilm.apk) | 1.15.0 | ~5.4 MB |
+| 🪟 Windows 10/11 | [AniFilm.exe](https://github.com/nikitos228098/anifilm/releases/download/anifilm/AniFilm.exe) | 1.15.0 | ~5.4 MB |
+| 🌐 Браузер | [anifilm.site](https://anifilm.site) | 1.15.0 | — |
 
 > Все сборки лежат в разделе [Releases](https://github.com/nikitos228098/anifilm/releases). Ссылки на скачивание постоянные.
 
@@ -94,7 +96,29 @@
 
 ---
 
-## 🆕 Что нового в 1.14.0
+## 🆕 Что нового в 1.15.0
+
+**Безопасность**
+- 🛡 **CSP и защитные заголовки** через `_headers`: строгий `script-src` (инлайн-скрипты вынесены в `/boot.js`), `X-Frame-Options: DENY`, `nosniff`, `Referrer-Policy`, `Permissions-Policy`, HSTS, `frame-ancestors 'none'`
+- 🔐 **APK подписан release-ключом** (v2-подпись, CN=AniFilm), `allowBackup=false`, `usesCleartextTraffic=false` — только HTTPS
+- 🧠 **Кэш проверки токенов** (60 с) — меньше запросов к Supabase; негативный кэш на 10 с
+- 🧱 **Лимиты `/api/log` и `/api/report` через D1** — не сбрасываются при перезапуске изолята
+- 🔒 **Замок генерации ИИ-подборки в D1** — одновременно генерирует только один воркер
+- 🩺 **`/api/health`** — проверка D1 и наличия ИИ-ключа для мониторинга
+- 🧹 **Ежедневная автоочистка**: логи 14 дней, жалобы 60–90 дней, уведомления 60 дней, сообщения 180 дней, старые `rate_limits`
+
+**Модерация и сообщество**
+- 🚫 **Блокировка пользователей**: блокирует сообщения, заявки, подборки; удаляет дружбу и pending-заявки. Список заблокированных — в разделе «Друзья», там же кнопка «Разблокировать»
+- 🚩 **Жалоба на пользователя** прямо из чата
+- 🧹 **Фильтр чата**: ссылки/контакты и грубые слова не отправляются (с понятной ошибкой)
+- 🗑 **Кнопка «Очистить переписку»** в чате (удаляет у обоих)
+- 📊 **Админ-панель** в настройках у владельца: пользователи, дружбы, оценки, сообщения, ошибки за 24 ч, последние логи, жалобы на плеер и пользователей, кнопка «Обновить»
+
+**Инфраструктура**
+- 🗺 **Прямые заходы на вкладки** (`/settings`, `/movies`, `/anime`, `/search?q=…` и др.) теперь отдают SPA, а не 404 — исправлено в Worker
+- 🛡 Cloudflare Web Analytics не блокируется CSP и не вызывает лишнюю перезагрузку
+
+### Из 1.14.0
 
 - 🔗 **Адреса как у взрослого сайта** — вкладки (`/movies`, `/anime`, `/favorites`, `/settings`…), поиск (`/search?q=…`) и открытые тайтлы (`/film/…`, `/anime/…`) сохраняются в адресной строке; кнопка «Назад» закрывает плеер или возвращает вкладку, а не уводит с сайта
 - ▶ **«Продолжить просмотр» в один клик** — карточка сразу запускает с сохранённой секунды, показывает «с 12:34» и получила кнопку «сначала»
@@ -215,6 +239,15 @@
 | Windows | Rust, wry/tao, WebView2 |
 | Аккаунты | Supabase Auth, Postgres RLS |
 | Локальный режим | Node.js / Express |
+
+## 🛡 Безопасность
+
+- Заголовки задаются в `public/_headers` (CSP, HSTS, X-Frame-Options, nosniff, Permissions-Policy).
+- Инлайн-скрипты вынесены в `public/boot.js` — CSP разрешает скрипты только с сайта и Cloudflare Insights.
+- Секреты Worker: `AI_API_KEY` (`npx wrangler secret put AI_API_KEY`), переменные `AI_BASE_URL`, `AI_MODEL` — в `wrangler.jsonc`.
+- Лимиты запросов хранятся в D1 (`rate_limits`), блокировки — в `blocks`, жалобы — в `content_reports` / `user_reports`, логи — в `client_logs`.
+- **Подпись Android:** release-сборка подписывается ключом `android/keystore/anifilm-release.jks` (пароли в `android/keystore/keystore.properties`, не коммитить). Сертификат SHA-256: `4353c031c2d8ac3ef08e20340f321ecec5b5a1bc92d2ee7e98a2c3f1d96cf6d9`. Сборка: `gradlew -p android assembleRelease` → `android/app/build/outputs/apk/release/app-release.apk`.
+- **Проверить в Supabase:** RLS на таблице `user_state` (политика `auth.uid() = user_id`) и подтверждение почты/капча в Auth — это настраивается только в панели Supabase.
 
 ---
 
