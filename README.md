@@ -4,7 +4,7 @@
   <p><b>Аниме, фильмы и сериалы на русском — без рекламы.</b><br/>Одна библиотека для веба, Android и Windows.</p>
 
   <p>
-    <img src="https://img.shields.io/badge/version-1.12.0-7c3aed?style=for-the-badge" alt="Версия 1.12.0" />
+    <img src="https://img.shields.io/badge/version-1.13.0-7c3aed?style=for-the-badge" alt="Версия 1.13.0" />
     <img src="https://img.shields.io/badge/platform-Android%20%7C%20Windows-7c3aed?style=for-the-badge" alt="Android и Windows" />
     <img src="https://img.shields.io/badge/web-anifilm.site-7c3aed?style=for-the-badge" alt="Сайт" />
   </p>
@@ -38,6 +38,7 @@
 - 💬 **Личные сообщения** — чат с друзьями и счётчик непрочитанных
 - ☁️ **Синхронизация** — статистика, ачивки, моменты и настройки на всех устройствах
 - 🎁 **AniFilm Wrapped** — итоги года с картинкой для шаринга
+- 🤖 **Подборка от ИИ** — 8 тайтлов с настроением и объяснением, обновляется раз в 3 дня
 - 📥 **Импорт закладок** — XML из Shikimori / MyAnimeList и JSON AniFilm
 - 🔗 **Ссылки на тайтлы** — `/film/…` и `/anime/…` сразу открывают плеер
 - 👀 **Активность друзей** — кто что смотрит и в какой комнате
@@ -63,9 +64,9 @@
 
 | Платформа | Файл | Версия | Размер |
 |-----------|------|--------|--------|
-| 🤖 Android 7.0+ | [AniFilm.apk](https://github.com/nikitos228098/anifilm/releases/download/anifilm/AniFilm.apk) | 1.12.0 | ~6.7 MB |
-| 🪟 Windows 10/11 | [AniFilm.exe](https://github.com/nikitos228098/anifilm/releases/download/anifilm/AniFilm.exe) | 1.12.0 | ~5.3 MB |
-| 🌐 Браузер | [anifilm.site](https://anifilm.site) | 1.12.0 | — |
+| 🤖 Android 7.0+ | [AniFilm.apk](https://github.com/nikitos228098/anifilm/releases/download/anifilm/AniFilm.apk) | 1.13.0 | ~6.7 MB |
+| 🪟 Windows 10/11 | [AniFilm.exe](https://github.com/nikitos228098/anifilm/releases/download/anifilm/AniFilm.exe) | 1.13.0 | ~5.3 MB |
+| 🌐 Браузер | [anifilm.site](https://anifilm.site) | 1.13.0 | — |
 
 > Все сборки лежат в разделе [Releases](https://github.com/nikitos228098/anifilm/releases). Ссылки на скачивание постоянные.
 
@@ -91,7 +92,17 @@
 
 ---
 
-## 🆕 Что нового в 1.12.0
+## 🆕 Что нового в 1.13.0
+
+- 🤖 **Подборка от ИИ** — блок на главной: 8 фильмов, сериалов и аниме с настроением и коротким объяснением «почему стоит посмотреть»
+- 🗓 **Обновление раз в 3 дня** — Cron Worker раз в сутки проверяет свежесть и генерирует новую подборку, если прошлой больше 3 дней
+- 🧠 **Модель `openai/gpt-5.4-mini`** через apimira (OpenAI-совместимый API); ключ хранится в Cloudflare Secrets (`AI_API_KEY`)
+- 🛡 **Защита от галлюцинаций** — ИИ выбирает только из каталога из 240+ тайтлов, сервер проверяет id, тип и подставляет постеры/рейтинги
+- 🔁 Новая подборка не повторяет тайтлы прошлой; при сбое API показывается закэшированная версия
+- ⚙️ **Настройки → Главная → «Подборка от ИИ»** — можно скрыть блок
+- 📦 В каталоге для ИИ 150 фильмов/сериалов и 90 аниме (`scripts/build-ai-catalog.mjs` обновляет список)
+
+### Из 1.12.0
 
 - 🛎 **Уведомления** — колокольчик в шапке: заявки в друзья, принятые заявки, рекомендации друзей (оценки 8+), новые сообщения
 - 💬 **Личные сообщения** — кнопка чата у каждого друга, переписка обновляется сама, счётчик непрочитанных
