@@ -4,7 +4,7 @@
   <p><b>Аниме, фильмы и сериалы на русском — без рекламы.</b><br/>Одна библиотека для веба, Android и Windows.</p>
 
   <p>
-    <img src="https://img.shields.io/badge/version-1.15.0-7c3aed?style=for-the-badge" alt="Версия 1.15.0" />
+    <img src="https://img.shields.io/badge/version-1.15.1-7c3aed?style=for-the-badge" alt="Версия 1.15.1" />
     <img src="https://img.shields.io/badge/platform-Android%20%7C%20Windows-7c3aed?style=for-the-badge" alt="Android и Windows" />
     <img src="https://img.shields.io/badge/web-anifilm.site-7c3aed?style=for-the-badge" alt="Сайт" />
   </p>
@@ -68,9 +68,9 @@
 
 | Платформа | Файл | Версия | Размер |
 |-----------|------|--------|--------|
-| 🤖 Android 7.0+ | [AniFilm.apk](https://github.com/nikitos228098/anifilm/releases/download/anifilm/AniFilm.apk) | 1.15.0 | ~5.4 MB |
-| 🪟 Windows 10/11 | [AniFilm.exe](https://github.com/nikitos228098/anifilm/releases/download/anifilm/AniFilm.exe) | 1.15.0 | ~5.4 MB |
-| 🌐 Браузер | [anifilm.site](https://anifilm.site) | 1.15.0 | — |
+| 🤖 Android 7.0+ | [AniFilm.apk](https://github.com/nikitos228098/anifilm/releases/download/anifilm/AniFilm.apk) | 1.15.1 | ~5.4 MB |
+| 🪟 Windows 10/11 | [AniFilm.exe](https://github.com/nikitos228098/anifilm/releases/download/anifilm/AniFilm.exe) | 1.15.1 | ~5.4 MB |
+| 🌐 Браузер | [anifilm.site](https://anifilm.site) | 1.15.1 | — |
 
 > Все сборки лежат в разделе [Releases](https://github.com/nikitos228098/anifilm/releases). Ссылки на скачивание постоянные.
 
@@ -96,7 +96,15 @@
 
 ---
 
-## 🆕 Что нового в 1.15.0
+## 🆕 Что нового в 1.15.1
+
+- 🧹 **Без дублей в «Продолжить просмотр»** — один тайтл показывается одной карточкой
+- 🔗 **Склейка по id с учётом типа** (KP / IMDb / локальный id, «film» и «series» — одна группа, «anime» — отдельная), по нормализованному названию и по оригинальному названию (`Dune: Part Two` ↔ `Дюна: Часть вторая`)
+- 🕒 **Остаётся самая свежая позиция**, а недостающие постер/жанры/серии подтягиваются из дубля
+- 🧽 **Старые дубли чистятся автоматически** при первом открытии списка и сохраняются в localStorage
+- 🎯 `getProgress` и `removeProgress` теперь сравнивают id как строки и различают аниме/видео
+
+### Из 1.15.0
 
 **Безопасность**
 - 🛡 **CSP и защитные заголовки** через `_headers`: строгий `script-src` (инлайн-скрипты вынесены в `/boot.js`), `X-Frame-Options: DENY`, `nosniff`, `Referrer-Policy`, `Permissions-Policy`, HSTS, `frame-ancestors 'none'`
