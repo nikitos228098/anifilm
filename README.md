@@ -4,7 +4,7 @@
   <p><b>Аниме, фильмы и сериалы на русском — без рекламы.</b><br/>Одна библиотека для веба, Android и Windows.</p>
 
   <p>
-    <img src="https://img.shields.io/badge/version-1.18.0-7c3aed?style=for-the-badge" alt="Версия 1.18.0" />
+    <img src="https://img.shields.io/badge/version-1.18.1-7c3aed?style=for-the-badge" alt="Версия 1.18.1" />
     <img src="https://img.shields.io/badge/platform-Android%20%7C%20Windows-7c3aed?style=for-the-badge" alt="Android и Windows" />
     <img src="https://img.shields.io/badge/web-anifilm.site-7c3aed?style=for-the-badge" alt="Сайт" />
   </p>
@@ -72,9 +72,9 @@
 
 | Платформа | Файл | Версия | Размер |
 |-----------|------|--------|--------|
-| 🤖 Android 7.0+ | [AniFilm.apk](https://github.com/nikitos228098/anifilm/releases/download/anifilm/AniFilm.apk) | 1.18.0 | ~5.4 MB |
-| 🪟 Windows 10/11 | [AniFilm.exe](https://github.com/nikitos228098/anifilm/releases/download/anifilm/AniFilm.exe) | 1.18.0 | ~5.4 MB |
-| 🌐 Браузер | [anifilm.site](https://anifilm.site) | 1.18.0 | — |
+| 🤖 Android 7.0+ | [AniFilm.apk](https://github.com/nikitos228098/anifilm/releases/download/anifilm/AniFilm.apk) | 1.18.1 | ~5.4 MB |
+| 🪟 Windows 10/11 | [AniFilm.exe](https://github.com/nikitos228098/anifilm/releases/download/anifilm/AniFilm.exe) | 1.18.1 | ~5.4 MB |
+| 🌐 Браузер | [anifilm.site](https://anifilm.site) | 1.18.1 | — |
 
 > Все сборки лежат в разделе [Releases](https://github.com/nikitos228098/anifilm/releases). Ссылки на скачивание постоянные.
 
@@ -100,7 +100,13 @@
 
 ---
 
-## 🆕 Что нового в 1.18.0 — всё для VIP
+## 🆕 Что нового в 1.18.1
+
+- 🖥 **Меньше пустых полей по краям на больших экранах** — основной контейнер расширен с `1800px` до `2400px`, боковые отступы уменьшены (`lg: 28px`, `2xl: 32px` вместо `48px`)
+- 🎬 Шапка, герой-баннер, каталоги, поиск, закладки и плеер выровнены по новому контейнеру
+- 🤖 Вкладка ИИ-поиска расширена с `1024px` до `1600px` — больше карточек в ряд и меньше полей
+
+### Из 1.18.0 — всё для VIP
 
 - 🎨 **Украшения профиля** — редактор в профиле: 4 анимированные рамки аватара (золото, неон, лёд, огонь), 5 обложек профиля, цвет ника (золото/фиолет/циан/роза/зелень), личный статус до 40 символов и витрина из 3 бейджей
 - 🏷 **Украшения везде** — рамка и цвет ника в профиле, публичном профиле, друзьях, чате, отзывах, топе месяца и Киноруме; анимированный VIP-значок
